@@ -1,0 +1,4 @@
+Long-term memory persists information
+across sessions.
+
+Semantic memory uses embeddings for retrieval.

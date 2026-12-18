@@ -1,0 +1,4 @@
+RAG means Retrieval Augmented Generation.
+
+RAG combines external knowledge retrieval
+with LLM generation.

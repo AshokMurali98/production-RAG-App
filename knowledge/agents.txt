@@ -1,0 +1,4 @@
+AI Agents are systems capable of reasoning,
+planning, memory and tool use.
+
+ReAct stands for Reason + Act.
